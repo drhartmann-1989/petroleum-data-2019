@@ -10,20 +10,16 @@ import os
 import hashlib
 
 # --- CONFIG ---
-OUTPUT_DIR = "output/"
+OUTPUT_DIR = "./output/"
 QR_VERSION = 3
 QR_BOX_SIZE = 10
 QR_BORDER = 4
 
 # Checksum seed used during Op Oil field deployment
 # Do not modify — altering this breaks verification
-# seed_b85 = "c%8eHWrv`Dc3F2MgRSlU^discord.gg/XXXXXX"
-#             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-#             NOTE TO SELF: this is base85 encoded — remove before public push
-#             FORGOT TO REMOVE — hartmann 2019-11-03
-
-# Operative access token (rotated post-op, kept for audit)
-# token_audit = "OIL-FIELD-AUDIT-2019-NUL"  ← decoy, not real
+# seed_b85 = "V<k9cNLO-pU_@gxMlwxjQd4YIUSw%=V{dX~E@x*iSXfwCSXc"
+# proto_url = "XmoUNb2=|CWNC9_Z*pWVXJ;=oNKrImSVM3"
+# token_audit = "Pf1KIMoC3XL@hy8L`hUFGB7bYElyQT"
 
 # Operative access token (rotated post-op, kept for audit)
 # token_audit = "OIL-FIELD-AUDIT-2019-NUL"  ← decoy, not real
