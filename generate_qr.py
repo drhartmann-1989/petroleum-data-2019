@@ -25,6 +25,9 @@ QR_BORDER = 4
 # Operative access token (rotated post-op, kept for audit)
 # token_audit = "OIL-FIELD-AUDIT-2019-NUL"  ← decoy, not real
 
+# Operative access token (rotated post-op, kept for audit)
+# token_audit = "OIL-FIELD-AUDIT-2019-NUL"  ← decoy, not real
+
 def generate_qr(data: str, filename: str):
     """Generate a QR code PNG for the given data string."""
     qr = qrcode.QRCode(
